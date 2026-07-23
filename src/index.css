@@ -1,0 +1,93 @@
+@import "@fontsource/sora/latin-600.css";
+@import "@fontsource/sora/latin-700.css";
+@import "@fontsource/sora/latin-800.css";
+@import "@fontsource/manrope/latin-400.css";
+@import "@fontsource/manrope/latin-500.css";
+@import "@fontsource/manrope/latin-600.css";
+@import "@fontsource/manrope/latin-700.css";
+@import "tailwindcss";
+
+/*
+  Design system tokens.
+
+  Accent (teal) reads as "clarity / forward motion" for the primary action color.
+  Category colors map to time-horizon temperature: daily (teal, immediate) is the
+  accent itself; monthly (amber) and yearly (violet) get progressively warmer/deeper
+  as the horizon lengthens. Success/danger are separate semantic hues so a goal's
+  outcome is never visually confused with its category.
+  `ink` is a custom cool, teal-leaning neutral scale rather than stock gray, so
+  light/dark surfaces feel considered against the accent instead of inherited.
+*/
+@theme {
+  --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink-50: #f5f9f9;
+  --color-ink-100: #e8efee;
+  --color-ink-200: #d6e2e1;
+  --color-ink-300: #b7c9c7;
+  --color-ink-400: #93abaa;
+  --color-ink-500: #708988;
+  --color-ink-600: #56706f;
+  --color-ink-700: #405454;
+  --color-ink-800: #2a3838;
+  --color-ink-900: #17201f;
+  --color-ink-950: #0d1413;
+
+  --color-accent-50: #eefbfa;
+  --color-accent-100: #d4f3f1;
+  --color-accent-200: #aee6e3;
+  --color-accent-300: #7bd2ce;
+  --color-accent-400: #46b3b0;
+  --color-accent-500: #0e7c86;
+  --color-accent-600: #0b6470;
+  --color-accent-700: #0a505a;
+  --color-accent-800: #0a4147;
+  --color-accent-900: #0a373c;
+  --color-accent-950: #051f23;
+
+  --color-amber-100: #fbebd1;
+  --color-amber-300: #e8c179;
+  --color-amber-400: #d9a94f;
+  --color-amber-600: #b8842a;
+  --color-amber-700: #8f6620;
+  --color-amber-900: #4a3510;
+  --color-amber-950: #2e2009;
+
+  --color-violet-100: #eae6f5;
+  --color-violet-300: #b7a7de;
+  --color-violet-400: #9683cb;
+  --color-violet-600: #6d5aa6;
+  --color-violet-700: #574686;
+  --color-violet-900: #2e2649;
+  --color-violet-950: #1c1730;
+
+  --color-emerald-100: #ddf5ea;
+  --color-emerald-300: #7fd9ae;
+  --color-emerald-400: #4cc48d;
+  --color-emerald-600: #1f9d6b;
+  --color-emerald-700: #167a54;
+  --color-emerald-900: #0d3f2c;
+  --color-emerald-950: #08281c;
+
+  --color-coral-100: #fbe2dc;
+  --color-coral-300: #f0a996;
+  --color-coral-400: #ea8468;
+  --color-coral-600: #e1543d;
+  --color-coral-700: #b33f2c;
+  --color-coral-900: #4d1c13;
+  --color-coral-950: #30110c;
+}
+
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+}
